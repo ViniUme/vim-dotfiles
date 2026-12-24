@@ -28,17 +28,4 @@ return {
       { "<leader>um", "<cmd>RenderMarkdown toggle<cr>", desc = "Toggle Render Markdown" },
     },
   },
-
-  {
-    "folke/snacks.nvim",
-    opts = {
-      picker = {
-        sources = {
-          files = {
-            hidden = true,
-          },
-        },
-      },
-    },
-  },
 }

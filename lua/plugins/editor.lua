@@ -18,14 +18,27 @@ return {
     "MeanderingProgrammer/render-markdown.nvim",
     dependencies = { "nvim-treesitter/nvim-treesitter", "nvim-mini/mini.icons" },
     lazy = false,
-    ft = { 'markdown' },
+    ft = { "markdown" },
     ---@module 'render-markdown'
     ---@type render.md.UserConfig
     opts = {
-      latex = { enabled = false }
+      latex = { enabled = false },
     },
     keys = {
-      { '<leader>um', '<cmd>RenderMarkdown toggle<cr>', desc = 'Toggle Render Markdown' }
-    }
+      { "<leader>um", "<cmd>RenderMarkdown toggle<cr>", desc = "Toggle Render Markdown" },
+    },
+  },
+
+  {
+    "folke/snacks.nvim",
+    opts = {
+      picker = {
+        sources = {
+          files = {
+            hidden = true,
+          },
+        },
+      },
+    },
   },
 }
